@@ -103,7 +103,7 @@ Every feature below is live at the deployed URL and demoable with no keys.
 - **Single signing key per deployment.** With no `RECEIPT_SIGNING_JWK`, an
   ephemeral key is generated per process; cross-instance verification requires a
   stable key (`node scripts/gen-key.mjs`).
-- **No CI workflow and no license file yet** — see [Repo notes](#repo-notes).
+- **No CI workflow yet** - see [Repo notes](#repo-notes).
 
 ## Stack
 
@@ -202,6 +202,5 @@ The full design doc, including the adversarial review that shaped it, is in
 
 ## Repo notes
 
-No `LICENSE` file is present yet, so reuse terms are unspecified — add one before
-treating this as open source. There is no CI workflow; the quality gates above are
+Released under the MIT License; see [`LICENSE`](./LICENSE). There is no CI workflow; the quality gates above are
 run locally (`npm test`, `npm run typecheck`, `npm run lint`).
